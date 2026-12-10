@@ -40,7 +40,7 @@
         };
 
         function_layer {
-            label = "Function"
+            label = "Function";
             bindings = <
 &kp TILDE  &trans  &trans  &trans  &trans  &trans  &trans    &trans    &trans        &trans     &trans           &trans  &trans  &kp DEL
 &trans     &trans  &trans  &trans  &trans  &trans  &trans    &trans    &kp INS       &trans     &kp PRINTSCREEN  &trans  &trans  &trans
