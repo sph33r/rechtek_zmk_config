@@ -26,6 +26,17 @@
         };
     };
 
+    combos {
+        compatible = "zmk,combos";
+
+        /* Both Shift keys (positions 41 and 52) toggle caps word */
+        combo_caps_word {
+            timeout-ms = <50>;
+            key-positions = <41 52>;
+            bindings = <&caps_word>;
+        };
+    };
+
     keymap {
         compatible = "zmk,keymap";
 
